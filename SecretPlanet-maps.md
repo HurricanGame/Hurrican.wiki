@@ -1,3 +1,5 @@
+Maps for the SecretPlanet userlevel.
+
 [[images/SecretP_Minimaps/SecretP_01_Jungle.jpg]]  
 
 [[images/SecretP_Minimaps/SecretP_02_Ascent.jpg]]  
