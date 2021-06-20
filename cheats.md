@@ -5,7 +5,7 @@ Open the console with [tab] and enter:
  benkenwurmus: 99 lifes
 * traveller in time: 999 time
 * derfnam znert: Godmode on/off
-* `trailblazer: infinite wheel on/off
+* trailblazer: infinite wheel on/off
 * dont stop me now: autofire +500s
 * supersize me: supershot +500s
 * trantor was here: all weapons + flamethrower on/off
