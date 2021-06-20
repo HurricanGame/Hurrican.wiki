@@ -10,8 +10,9 @@ Further work by Pickle and Stefan Schmidt (thrimbor)
 
 ***
 
-[[cheats]]
+[[Screenshots]]
 
+[[help]]
 
 [[cheats]]
 
