@@ -1,8 +1,8 @@
+Maps for the sandard levels.
+
 [[images/Minimaps/map1.png]]  
 
 [[images/Minimaps/map2.png]]  
-
-[[images/Minimaps/map3.png]]  
 
 [[images/Minimaps/map4.png]]  
 
