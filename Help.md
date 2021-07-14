@@ -28,5 +28,7 @@ Hurrican
   -PS x, --pathsave x     : Use this path for the game's save data
                             i.e. save-games, settings, high-scores, etc.
   -C,    --crt            : Simulate CRT effects for a retro look
+         --custom x       : Play custom userlevel
+         --level x        : Load selected level map
 
 ```
