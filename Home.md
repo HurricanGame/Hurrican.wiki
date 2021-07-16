@@ -12,9 +12,11 @@ Further work by Pickle and Stefan Schmidt (thrimbor)
 
 [[Screenshots]]
 
-[[help]]
+command line [[help]]
 
 [[cheats]]
+
+[[Userlevels]]
 
 [[Maps]]
 
