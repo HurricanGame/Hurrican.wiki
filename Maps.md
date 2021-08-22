@@ -1,4 +1,4 @@
-Maps for the sandard levels, from http://selmiak.bplaced.net/games/pc/index.php?lang=eng&game=Hurrican&page=main
+Maps for the standard levels, from http://selmiak.bplaced.net/games/pc/index.php?lang=eng&game=Hurrican&page=main
 
 [[images/Minimaps/map1.png]]  
 
