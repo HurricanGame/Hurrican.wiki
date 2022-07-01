@@ -30,5 +30,5 @@ Hurrican
   -C,    --crt            : Simulate CRT effects for a retro look
          --custom x       : Play custom userlevel
          --level x        : Load selected level map
-
+         --arcade         : keyboard is treated as a joystick (for use with X-Arcade controller)
 ```
