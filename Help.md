@@ -27,7 +27,11 @@ Hurrican
                             i.e. music, sound, graphics, levels, etc.
   -PS x, --pathsave x     : Use this path for the game's save data
                             i.e. save-games, settings, high-scores, etc.
-  -C,    --crt            : Simulate CRT effects for a retro look
+  -C,    --crt            : Simulate all CRT effects (except noise) for a retro look
+         --scanlines      : CRT effects: enable scanlines
+         --colorbleed     : CRT effects: enable color bleeding
+         --screencurve    : CRT effects: enable screen curvature
+         --screennoise    : CRT effects: enable screen noise
          --custom x       : Play custom userlevel
          --level x        : Load selected level map
          --arcade         : Enable arcade mode, where keyboard is treated as a joystick
